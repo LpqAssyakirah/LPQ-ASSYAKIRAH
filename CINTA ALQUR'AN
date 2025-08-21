@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LPQ Assyaqirah - Cinta Al-Qur'an</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50">
+  <!-- Header -->
+  <header class="bg-green-700 text-white p-6 text-center shadow-lg">
+    <h1 class="text-3xl font-bold">LPQ Assyaqirah</h1>
+    <p class="mt-2">Menjadi pusat pembinaan Al-Qur’an dalam membentuk generasi cinta Qur’an</p>
+  </header>  <!-- Hero Section -->  <section class="text-center py-16 bg-gradient-to-r from-green-100 to-green-200">
+    <h2 class="text-4xl font-bold text-green-800">Belajar Al-Qur’an dengan Metode Mudah & Menyenangkan</h2>
+    <p class="mt-4 text-lg text-gray-700 max-w-2xl mx-auto">Dengan bimbingan ustadz/ustadzah berpengalaman, anak-anak akan belajar membaca, memahami, dan mencintai Al-Qur’an dengan tartil, tajwid, dan nada berirama.</p>
+    <a href="https://wa.me/6281213356550" class="mt-6 inline-block bg-green-700 text-white px-6 py-3 rounded-xl shadow hover:bg-green-800 transition">Daftar Sekarang</a>
+  </section>  <!-- Benefit Section -->  <section class="py-16 px-6 max-w-5xl mx-auto grid md:grid-cols-3 gap-8">
+    <div class="bg-white rounded-2xl shadow p-6 text-center">
+      <h3 class="text-xl font-semibold text-green-700">Metode Tajwid & Tartil</h3>
+      <p class="mt-2 text-gray-600">Mengajarkan Al-Qur’an sesuai tajwid, tartil, dan mujawwad.</p>
+    </div>
+    <div class="bg-white rounded-2xl shadow p-6 text-center">
+      <h3 class="text-xl font-semibold text-green-700">Pembiasaan Membaca</h3>
+      <p class="mt-2 text-gray-600">Membentuk kebiasaan membaca Al-Qur’an dengan suara merdu.</p>
+    </div>
+    <div class="bg-white rounded-2xl shadow p-6 text-center">
+      <h3 class="text-xl font-semibold text-green-700">Cinta Al-Qur’an</h3>
+      <p class="mt-2 text-gray-600">Menumbuhkan kecintaan kepada Al-Qur’an dengan teladan nyata.</p>
+    </div>
+  </section>  <!-- Call to Action -->  <section class="bg-green-700 text-white text-center py-12">
+    <h2 class="text-2xl font-bold">Segera Bergabung Bersama LPQ Assyaqirah</h2>
+    <p class="mt-2">Jl. Tiga Berlian VIII No.123, Mekarsari, Cimanggis, Depok</p>
+    <a href="https://wa.me/6281213356550" class="mt-6 inline-block bg-white text-green-700 px-6 py-3 rounded-xl shadow hover:bg-gray-200 transition">Hubungi via WhatsApp</a>
+  </section>  <!-- Footer -->  <footer class="bg-gray-800 text-white text-center p-6">
+    <p>&copy; 2025 LPQ Assyaqirah. All rights reserved.</p>
+  </footer>
+</body>
+</html>
